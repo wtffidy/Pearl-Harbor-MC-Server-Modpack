@@ -1,0 +1,10 @@
+# Local Minecraft runtime files
+logs/
+crash-reports/
+screenshots/
+saves/
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
