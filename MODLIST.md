@@ -14,6 +14,14 @@ The complete project list from the included CurseForge export.
 
 The exported `manifest.json` pins the CurseForge project IDs and file IDs used by this pack. The links below go to each project's CurseForge page.
 
+**The visual extras are included in the modpack export.** The 6 resource packs and 8 shader packs below are imported with the profile; players can choose which ones to enable in Minecraft. They are not merely suggestions or a separate manual download list.
+
+- Resource packs: **Options → Resource Packs**
+- Shaders: **Options → Video Settings → Shader Packs** (Iris)
+
+You do not need to enable every visual option at once. For example, choose the Faithful resolution and shader combination that suits your preference and hardware.
+
+
 ## Mods and libraries
 
 - [Animatica Refabricated](https://www.curseforge.com/minecraft/mc-mods/animatica-refabricated)
