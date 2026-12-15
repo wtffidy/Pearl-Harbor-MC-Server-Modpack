@@ -35,6 +35,22 @@ This is a **Fabric** pack. It is not a Forge or NeoForge profile.
 
 **Import the ZIP through the launcher.** Do not drop the exported ZIP directly into your Minecraft `mods` folder. The archive is a CurseForge manifest export, not a folder of standalone mod JARs.
 
+
+### Prism Launcher
+
+1. Download and install [Prism Launcher](https://prismlauncher.org/), then sign in with your Microsoft account.
+2. Download [Pearl-Harbor-Server-Modpack.zip](Pearl-Harbor-Server-Modpack.zip) from this repository.
+3. Open Prism Launcher and click **Add Instance**.
+4. Select **Import** in the left sidebar.
+5. Choose the downloaded `Pearl-Harbor-Server-Modpack.zip` file (or paste its direct download URL if you prefer importing from a URL).
+6. Confirm the import and let Prism download the required files and apply the included configuration overrides.
+7. Once the instance appears, launch it. Check the instance's version settings if needed: it must use **Minecraft 26.3** and **Fabric Loader 0.20.1**.
+
+**Prism download note:** Some CurseForge-hosted files may require a browser download or an extra confirmation. Follow any download prompts Prism displays and use the exact file/version it requests. If a required file cannot be obtained through Prism, import the same ZIP with the CurseForge app instead.
+
+Do not extract this ZIP into the `mods` folder. Import the archive as a modpack so the launcher can read its manifest and install the correct files.
+
+
 ### Before joining
 
 - Make sure the profile is running **Minecraft 26.3** with **Fabric Loader 0.20.1**.
