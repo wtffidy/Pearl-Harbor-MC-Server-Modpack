@@ -22,6 +22,19 @@ Check that channel for the address before connecting. The IP is intentionally no
 
 This is a **Fabric** pack. It is not a Forge or NeoForge profile.
 
+## Included shaders and resource packs
+
+The modpack export also includes **6 resource packs and 8 shader packs**. They are part of the pack, alongside the mods, and are included when the launcher imports the profile. You do not need to track them down and install them one by one.
+
+After importing and launching:
+
+- Open **Options → Resource Packs** to review and enable the included resource packs.
+- Open **Options → Video Settings → Shader Packs** (provided by Iris) to choose a shader.
+- You can leave visual extras disabled, switch between them, or choose the options that perform best on your PC. You do not need to enable every pack at once.
+
+See [MODLIST.md](MODLIST.md) for the complete names and CurseForge pages of all included mods, resource packs, and shaders.
+
+
 ## Installation
 
 ### CurseForge (recommended)
